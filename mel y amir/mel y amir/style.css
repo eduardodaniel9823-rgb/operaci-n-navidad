@@ -1,0 +1,300 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: linear-gradient(
+    180deg,
+    #071b35,
+    #123f59,
+    #17634d
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+h1 {
+  font-size: 48px;
+  color: #ffd76a;
+  margin-bottom: 0;
+  text-shadow: 3px 3px #8b2020;
+}
+
+h2 {
+  font-size: 38px;
+  color: #ffffff;
+  margin-top: 5px;
+}
+
+h3 {
+  color: #ffd76a;
+  margin-top: 35px;
+}
+
+p {
+  font-size: 18px;
+}
+
+button {
+  padding: 18px 30px;
+  margin: 12px;
+  border: 3px solid #ffffff;
+  border-radius: 15px;
+  background: #b52d38;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e44b51;
+  transform: scale(1.05);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.game {
+  width: 90%;
+  max-width: 700px;
+  padding: 30px;
+  text-align: center;
+}
+
+.enemy-image {
+  display: block;
+  width: 220px;
+  max-width: 80%;
+  height: 260px;
+  object-fit: contain;
+  margin: 15px auto;
+  filter: drop-shadow(0 0 12px #55bbff);
+}
+
+.glitch-effect {
+  color: #ff4bff;
+  text-shadow: 3px 0 red, -3px 0 cyan;
+  animation: glitch 0.2s infinite;
+}
+
+@keyframes glitch {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(3px);
+  }
+  50% {
+    transform: translateX(-3px);
+  }
+  75% {
+    transform: translateX(2px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.carta-navidad {
+  background: #fff4d6;
+  color: #542d1b;
+  border: 5px double #a52a2a;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 450px;
+  box-shadow: 0 5px 15px #0005;
+  font-family: Georgia, serif;
+  line-height: 1.8;
+}
+
+.carta-navidad h2 {
+  color: #a52a2a;
+  text-align: center;
+}
+
+.carta-navidad h3 {
+  color: #176b38;
+  text-align: right;
+  margin-top: 30px;
+}
+.mensaje-decorado {
+  background: linear-gradient(135deg, #292044, #49315e);
+  border: 3px solid #e8c978;
+  border-radius: 20px;
+  padding: 30px 20px;
+  margin: 50px auto;
+  max-width: 400px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 25px #e8c97866;
+  animation: aparecerMensaje 0.5s ease;
+}
+
+.mensaje-decorado h2 {
+  color: #ffe49a;
+}
+
+.mensaje-decorado p {
+  font-size: 23px;
+  line-height: 1.8;
+  margin: 25px 10px;
+}
+
+@keyframes aparecerMensaje {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+/* PRESENTACIÓN DE MR. PUZZLES */
+.pantalla-puzzles {
+  background: linear-gradient(145deg, #160d25, #30204b, #10101c);
+  border: 5px solid #d6b5ff;
+  border-radius: 22px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 500px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 20px #a855f7, inset 0 0 25px #8b5cf6;
+}
+
+.pantalla-puzzles h1 {
+  color: #f0d5ff;
+  font-size: 32px;
+  text-shadow: 0 0 12px #c084fc;
+  letter-spacing: 3px;
+}
+
+.pantalla-puzzles .senal-tv {
+  color: #ff5555;
+  font-weight: bold;
+  letter-spacing: 3px;
+  animation: parpadeoTV 1s infinite alternate;
+}
+
+.pantalla-puzzles button {
+  background: #8b35c9;
+  color: white;
+  border: 2px solid #e5c5ff;
+  border-radius: 12px;
+  padding: 14px 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@keyframes parpadeoTV {
+  from { opacity: 1; }
+  to { opacity: 0.45; }
+}
+.pantalla-mensaje-puzzles {
+  background: linear-gradient(145deg, #100b1c, #30204b, #171027);
+  border: 4px solid #c084fc;
+  border-radius: 20px;
+  padding: 30px 20px;
+  margin: 40px auto;
+  max-width: 420px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 25px #a855f7, inset 0 0 20px #6b21a8;
+  animation: aparecerMensaje 0.5s ease;
+}
+
+.pantalla-mensaje-puzzles h2 {
+  color: #e9d5ff;
+  font-size: 28px;
+  text-shadow: 0 0 12px #c084fc;
+  letter-spacing: 2px;
+}
+
+.pantalla-mensaje-puzzles p {
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.pantalla-mensaje-puzzles button {
+  background: #762eb5;
+  color: white;
+  border: 2px solid #e9d5ff;
+  border-radius: 12px;
+  padding: 13px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 12px #a855f7;
+}
+
+.pantalla-mensaje-puzzles button:hover {
+  background: #994bd6;
+  transform: scale(1.05);
+}
+.pantalla-just-monika {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #f5b9d0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: aparecerMonika 0.7s ease;
+}
+
+.pantalla-just-monika h1 {
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 42px;
+  letter-spacing: 5px;
+  text-shadow: 0 0 15px #d94c91;
+}
+
+@keyframes aparecerMonika {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* CARTA  PARA AMIR */
+.carta-amir {
+  background: #fff3a6;
+  color: #554315;
+  border: 3px solid #e0b323;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px auto;
+  max-width: 500px;
+  box-shadow: 0 5px 18px rgba(180, 140, 20, 0.3);
+  font-family: Georgia, serif;
+  text-align: left;
+  line-height: 1.8;
+}
+
+.carta-amir h2 {
+  color: #a87500;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.carta-amir p {
+  margin-bottom: 18px;
+}
+
+.carta-amir .firma-amir {
+  color: #9b7000;
+  text-align: right;
+  font-style: italic;
+  font-weight: bold;
+}
